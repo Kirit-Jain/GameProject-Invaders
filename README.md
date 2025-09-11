@@ -1,6 +1,10 @@
 # Project Title: On-Rails Spaceship Shooter
 
-[![Gameplay Video Thumbnail](https://placehold.co/600x400/1e293b/ffffff?text=Click+to+Watch+Gameplay!)](https://www.youtube.com/watch?v=your_video_id)
+<a href="https://youtu.be/Zj8gXzTbUkw">
+  <img src="https://github.com/Kirit-Jain/GameProject-Invaders/blob/main/Assets/thumbnail%20image/Invaders_thumbnail.png" alt="Gameplay Video Thumbnail" width="450"/>
+</a>
+<br/>
+*Click the image above to watch a video of the gameplay!*
 
 ## 🚀 About This Project
 
@@ -32,16 +36,10 @@ This game is the result of completing the [Your Udemy Course Name] course. It wa
 
 * Creating particle effects for explosions and weapons.
 
-* Designing and implementing enemy AI and wave patterns.
+* Designing and implementing enemy Boss and wave patterns.
 
 * Importing and integrating custom 3D models from Blender into Unity.
 
 ## 🎮 How to Play
 
-*(Optional: Add instructions here if you have a playable build)*
-
-1. Clone the repository.
-
-2. Open the project in Unity Hub (Version X.X.X).
-
-3. Load the main scene and hit "Play"!
+* You can download it from the link here. https://kiri314.itch.io/invaders
