@@ -1,3 +1,5 @@
+**Note:** This project was developed as part of my learning journey through the "Complete C# Unity 3D Game Development in Unity 6" by instructor Stephen Hubbard. The core framework and assets were provided by the course.
+
 # Project Title: On-Rails Spaceship Shooter
 
 <a href="https://youtu.be/Zj8gXzTbUkw">
@@ -28,15 +30,16 @@ This is an on-rails 3D space shooter game developed in Unity. The player control
 
 * **Assets:** A mix of custom-made models, standard Unity assets, and resources from third-party creators.
 
-## Learning Journey
+## Key Learning & My contibutions:
+While following the course, I focused on mastering the following concepts:
+- *Core Mechanics:* Mechanics like shooting, dodging, firing etc.
+- *Animation track:* Animation track for the predefined path.
+- *UI system:* Mainataing health Bar
 
-This game is the result of completing the [Your Udemy Course Name] course. It was a fantastic learning experience that covered:
+My personal customizations include:
+- *Boss implementation:* Implemented the boss mechanics by pausing the path animation, and also gave the orbital strike attacks
 
-* Setting up on-rails movement and player controls.
 
-* Creating particle effects for explosions and weapons.
-
-* Designing and implementing enemy Boss and wave patterns.
 
 * Importing and integrating custom 3D models from Blender into Unity.
 
